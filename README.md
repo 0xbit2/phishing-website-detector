@@ -9,7 +9,7 @@ A Python-based machine learning pipeline that classifies websites as **Phishing*
 - **Tools:** Python 3.13, Jupyter Notebook, scikit-learn, pandas, matplotlib, ucimlrepo
 
 ## Model Performance
-- **Test Accuracy:** **96.70%**
+- **Test Accuracy:** **96.70%** **i aimed 95% BTW lol**
 - **Phishing (Class 0):** Precision `0.97` | Recall `0.95` | F1-Score `0.96`
 - **Legitimate (Class 1):** Precision `0.96` | Recall `0.98` | F1-Score `0.97`
 
@@ -32,9 +32,51 @@ A Python-based machine learning pipeline that classifies websites as **Phishing*
 ![Feature Importance](feature_importance.png)
 
 ## How to Run Locally
-1. Clone or download this repository.
-2. Create and activate a Python 3.13 virtual environment:
-   ```bash
-   python -m venv phishing-env
-   phishing-env\Scripts\activate   # Windows
-   source phishing-env/bin/activate # macOS/Linux
+### 1. Check Python (3.13+ required)
+Open **Command Prompt** (Windows) or **Terminal** (macOS) and check your version:
+```bash
+python --version    # Windows
+python3 --version   # macOS
+```
+If you don't have Python 3.13+, download it from [python.org/downloads](https://www.python.org/downloads/) (on Windows, tick **"Add python.exe to PATH"** during installation).
+
+### 2. Download the project and open the folder
+Download or clone this repository, then navigate into the project folder in your terminal:
+```bash
+cd phishing-website-detector
+```
+
+### 3. Create and activate a virtual environment
+```bash
+# Create the environment
+python -m venv phishing-env       # Windows
+python3 -m venv phishing-env      # macOS
+
+# Activate it
+phishing-env\Scripts\activate     # Windows
+source phishing-env/bin/activate  # macOS
+```
+You should see `(phishing-env)` at the start of your terminal prompt.
+
+### 4. Install dependencies
+```bash
+pip install -r requirements.txt
+```
+
+### 5. Launch and run the notebook
+```bash
+jupyter notebook
+```
+1. Open the browser tab that launches (or copy the `http://localhost:8888/...` link with the token from your terminal).
+2. Click **`phishing_detector.ipynb`**.
+3. Run cells one by one using **`Shift + Enter`**, or click **Kernel → Restart Kernel and Run All Cells** to execute the full pipeline.
+
+---
+
+## Files in This Repository
+- `phishing_detector.ipynb` — Complete ML pipeline (data loading, exploration, training, evaluation, and risk prediction function)
+- `requirements.txt` — Required Python libraries
+- `class_distribution.png`, `confusion_matrix.png`, `feature_importance.png` — Saved result charts
+
+## License
+This project is licensed under the MIT License
