@@ -9,7 +9,7 @@ A Python-based machine learning pipeline that classifies websites as **Phishing*
 - **Tools:** Python 3.13, Jupyter Notebook, scikit-learn, pandas, matplotlib, ucimlrepo
 
 ## Model Performance
-- **Test Accuracy:** **96.70%** **i aimed 95% BTW lol**
+- **Test Accuracy:** **96.70%** 
 - **Phishing (Class 0):** Precision `0.97` | Recall `0.95` | F1-Score `0.96`
 - **Legitimate (Class 1):** Precision `0.96` | Recall `0.98` | F1-Score `0.97`
 
