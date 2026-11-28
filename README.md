@@ -28,7 +28,7 @@ A Python-based machine learning pipeline that classifies websites as **Phishing*
 ### Confusion Matrix
 ![Confusion Matrix](confusion_matrix.png)
 
-### Top 10 Feature Importances
+### Feature Importance
 ![Feature Importance](feature_importance.png)
 
 ## How to Run Locally
