@@ -1,4 +1,4 @@
-# Phishing Website Detector Using Machine Learning
+# Phishing Website Detector Pipeline Using Machine Learning
 
 A Python-based machine learning pipeline that classifies websites as **Phishing** or **Legitimate** using 30 URL and security features from the UCI Phishing Websites dataset (ID 327).
 
