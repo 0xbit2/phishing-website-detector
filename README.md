@@ -49,14 +49,14 @@ cd phishing-website-detector
 ### 3. Create and activate a virtual environment
 ```bash
 # Create the environment
-python -m venv phishing-env       # Windows
-python3 -m venv phishing-env      # macOS
+python -m venv pdenv       # Windows
+python3 -m venv pdenv      # macOS
 
 # Activate it
-phishing-env\Scripts\activate     # Windows
-source phishing-env/bin/activate  # macOS
+pdenv\Scripts\activate     # Windows
+source pdenv/bin/activate  # macOS
 ```
-You should see `(phishing-env)` at the start of your terminal prompt.
+You should see `(pdenv)` at the start of your terminal prompt.
 
 ### 4. Install dependencies
 ```bash
