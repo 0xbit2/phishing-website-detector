@@ -2,7 +2,7 @@
 
 A Python-based machine learning pipeline that classifies websites as **Phishing** or **Legitimate** using 30 URL and security features from the UCI Phishing Websites dataset (ID 327).
 
-## Project Overview
+## Project At a Glance (An Overview)
 - **Algorithm:** Random Forest Classifier (`n_estimators=100`, `random_state=42`)
 - **Dataset:** UCI Phishing Websites Dataset (11,055 websites: 6,157 Legitimate, 4,898 Phishing)
 - **Train/Test Split:** 80% Training (8,844) / 20% Testing (2,211)
